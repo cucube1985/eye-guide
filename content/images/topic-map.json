@@ -691,5 +691,73 @@
         ]
       }
     ]
+  },
+  "acanthamoeba-keratitis": {
+    "heading": "각막 사진으로 비교하는 주요 소견",
+    "intro": "가성수지상 상피 병변, 고리 모양 기질 침윤, 신경 주위 침윤, 진행된 각막 손상을 비교합니다. 서로 다른 증례의 예시이며 사진의 순서가 정해진 진행 단계나 개인의 예후를 뜻하지 않습니다.",
+    "layout": "compare",
+    "items": [
+      {
+        "assetId": "acanthamoeba-pseudodendritic",
+        "label": "① 초기 가성수지상 병변",
+        "title": "가성수지상 각막염으로 보고된 증례",
+        "region": {
+          "x": 0,
+          "y": 0,
+          "width": 299,
+          "height": 220
+        },
+        "regionLabel": "A 패널",
+        "alt": "초기 가성수지상 각막염으로 보고된 환자의 각막 세극등 사진 A 패널",
+        "caption": "원문이 가성수지상 각막염으로 기술한 A 패널입니다. 헤르페스와 비슷한 표면 병변으로 오인될 수 있습니다. 가시아메바와 세균이 함께 확인된 증례이며, 원본 해상도가 낮아 가는 가지 모양의 세부 평가에는 한계가 있습니다."
+      },
+      {
+        "assetId": "acanthamoeba-clinical-signs",
+        "label": "② 기질 침윤의 한 형태",
+        "title": "고리 모양 기질 침윤",
+        "region": {
+          "x": 613,
+          "y": 13,
+          "width": 750,
+          "height": 523
+        },
+        "regionLabel": "B 패널",
+        "alt": "각막의 중간 주변부를 따라 회백색 혼탁이 고리처럼 이어지는 기질 침윤",
+        "caption": "각막 속 혼탁이 고리처럼 이어진 기질 침윤의 예입니다. 초기의 작은 다초점 침윤과는 다른 형태이며, 고리가 없다고 가시아메바를 배제하거나 고리만으로 확진하지 않습니다."
+      },
+      {
+        "assetId": "acanthamoeba-clinical-signs",
+        "label": "③ 신경을 따라 나타난 침윤",
+        "title": "방사상 각막 신경 주위 침윤",
+        "region": {
+          "x": 1363,
+          "y": 13,
+          "width": 554,
+          "height": 523
+        },
+        "regionLabel": "C 패널",
+        "alt": "각막 신경을 따라 선 모양으로 나타나는 회백색 방사상 침윤을 세극등으로 촬영한 사진",
+        "caption": "각막 신경을 따라 방사상·선 모양의 하얀 침윤이 보이는 예입니다. 가시아메바 감염을 의심하는 단서지만 단독 확진 소견은 아닙니다."
+      },
+      {
+        "assetId": "keratitis-acanthamoeba",
+        "label": "④ 기존 가이드의 진행된 사례"
+      }
+    ],
+    "sectionGroups": [
+      {
+        "sectionTitle": "영양형과 낭포는 어떻게 다른가요?",
+        "heading": "현미경 소견과 살아 있는 영양형",
+        "intro": "생체 공초점현미경의 낭포 사진과 배양한 영양형의 움직임은 서로 다른 검사·자료입니다. GIF 재생 버튼을 누르면 실제 배양 영상의 일부를 볼 수 있습니다.",
+        "items": [
+          {
+            "assetId": "acanthamoeba-confocal"
+          },
+          {
+            "assetId": "acanthamoeba-trophozoite-motion"
+          }
+        ]
+      }
+    ]
   }
 }

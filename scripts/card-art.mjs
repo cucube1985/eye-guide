@@ -24,6 +24,7 @@ export const cardConcepts={
   'pterygium':['wing','wing'],
   'keratitis':['sore','cornea'],
   'contact-lens-keratitis':['sore','contact'],
+  'acanthamoeba-keratitis':['sore','germ'],
   'cataract':['calm','lens'],
   'cataract-timing':['calm','lens-calendar'],
   'presbyopia':['calm','book'],

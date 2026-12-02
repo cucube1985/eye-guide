@@ -1,0 +1,99 @@
+[
+  {
+    "id": "acanthamoeba-pseudodendritic",
+    "src": "./images/acanthamoeba-pseudodendritic.jpg",
+    "title": "가성수지상 병변을 보인 초기 증례",
+    "originalTitle": "Battaini et al., EID 2018, Figure A–D",
+    "alt": "네 패널 원본 중 A는 가성수지상 각막염으로 기술된 세극등 사진이며 B와 D는 아메바, C는 공생 세균의 현미경 사진",
+    "caption": "원문에서 A는 가성수지상 각막염으로 기술되었습니다. 이 증례는 가시아메바와 세균이 함께 확인된 감염입니다. 사진만으로 단독 감염이나 헤르페스 감염을 구분할 수 없습니다. B·D는 아메바, C는 공생 세균이며 C를 가시아메바로 해석하지 않습니다.",
+    "author": "Alexandre Battaini, Bernard La Scola, Gaëlle Ho Wang Yin, Louis Hoffart, Michel Drancourt / Emerging Infectious Diseases 2018",
+    "license": "Public domain",
+    "licenseUrl": "https://stacks.cdc.gov/view/cdc/51369",
+    "sourceUrl": "https://wwwnc.cdc.gov/eid/article/24/2/17-0541-f1",
+    "originalUrl": "https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg",
+    "downloadUrl": "https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg",
+    "width": 600,
+    "height": 449,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "네 패널을 포함한 원본 JPEG 유지. 화면에서 A 패널만 영역 확대하며 원본 확대에서는 전체를 표시. 한국어 캡션 추가.",
+    "metadataEvidence": {
+      "License": "CDC Stacks cdc:51369 marks the article Public Domain.",
+      "Panel": "Original Figure A is explicitly described as pseudo-dendritic keratitis; case included bacterial coinfection."
+    }
+  },
+  {
+    "id": "acanthamoeba-clinical-signs",
+    "src": "./images/acanthamoeba-clinical-signs.png",
+    "title": "상피 변화·고리 침윤·신경 주위 침윤",
+    "originalTitle": "Fu et al., Life 2025;15:933, Figure 1",
+    "alt": "가시아메바 각막염에서 A 불규칙한 상피 결손, B 중간 주변부의 고리 침윤, C 각막 신경을 따라 방사상으로 나타난 침윤을 비교한 세극등 사진",
+    "caption": "A는 불규칙한 상피 결손, B는 고리 모양 기질 침윤, C는 신경을 따라 나타난 방사상 침윤의 예입니다. 모두 같은 환자의 시간 경과를 촬영한 사진이라는 뜻은 아닙니다.",
+    "author": "Lanxing Fu, Joanna Wasielica-Poslednik, Gerd Geerling, Scott Robbie, Fabiana D’Esposito, Mutali Musa, Daniele Tognetto, Rosa Giglio, Caterina Gagliano, Marco Zeppieri / Life 2025",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.mdpi.com/2075-1729/15/6/933",
+    "originalUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png",
+    "downloadUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png",
+    "width": 1926,
+    "height": 601,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "원본 PNG 유지. B·C 패널을 각각 CSS 영역 확대로 표시하며, 크게 보기에서는 전체 원본 표시. 한국어 캡션 추가.",
+    "metadataEvidence": {
+      "License": "Article footer: Copyright 2025 by the authors, CC BY 4.0. Figure 1 has no separate third-party credit or restriction.",
+      "Caption": "Figure 1: A epitheliopathy; B immune ring; C perineuritis with radial infiltrates along corneal nerves."
+    }
+  },
+  {
+    "id": "acanthamoeba-confocal",
+    "src": "./images/acanthamoeba-confocal.png",
+    "title": "생체 공초점현미경에서 보이는 낭포",
+    "originalTitle": "Fu et al., Life 2025;15:933, Figure 2",
+    "alt": "각막 표층 상피와 앞쪽 기질의 공초점현미경 영상에서 밝고 둥글거나 고리 모양으로 보이는 가시아메바 낭포의 예",
+    "caption": "원문의 A는 표층 상피, B는 앞쪽 기질의 낭포 소견입니다. 밝은 원형·고리 모양 구조를 살피지만 밝은 점이 모두 낭포는 아니며, 검사 숙련도와 검체 검사·임상 소견을 함께 판단합니다.",
+    "author": "Lanxing Fu et al. / Life 2025;15:933, Figure 2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.mdpi.com/2075-1729/15/6/933",
+    "originalUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png",
+    "downloadUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png",
+    "width": 2995,
+    "height": 1565,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "원본 PNG 내용 변경 없이 저장. 한국어 설명은 별도 캡션으로 추가.",
+    "metadataEvidence": {
+      "License": "Article footer CC BY 4.0, Figure 2 has no separate third-party restriction.",
+      "Caption": "In vivo confocal microscopy images of Acanthamoeba cysts: A superficial epithelium, B anterior stroma."
+    }
+  },
+  {
+    "id": "acanthamoeba-trophozoite-motion",
+    "src": "./images/acanthamoeba-trophozoite-motion.gif",
+    "title": "살아 있는 영양형의 형태 변화 · GIF",
+    "originalTitle": "CIL:19326, Acanthamoeba castellanii — Thelma Dunnebacke (2011)",
+    "alt": "배양한 살아 있는 가시아메바 영양형이 위족을 내밀고 거두며 모양을 바꾸는 실제 위상차 현미경 영상",
+    "caption": "배양한 가시아메바 영양형의 실제 위상차 현미경 영상입니다. 위족을 내밀고 모양을 바꾸는 부분을 20초 발췌했습니다. 환자 각막 내부 영상이 아니며, 원본 촬영의 실제 시간 배율이 알려져 있지 않아 감염 진행 속도를 나타내지 않습니다.",
+    "author": "Thelma Dunnebacke (2011) / Cell Image Library, CIL:19326",
+    "license": "Public domain",
+    "licenseUrl": "https://www.cellimagelibrary.org/images/19326",
+    "sourceUrl": "https://www.cellimagelibrary.org/images/19326",
+    "originalUrl": "https://www.cellimagelibrary.org/download/web_mp4/19326",
+    "downloadUrl": "https://www.cellimagelibrary.org/download/web_mp4/19326",
+    "width": 320,
+    "height": 240,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "Public Domain MP4의 12–32초 구간을 시간 흐름 변경 없이 5fps·64색·320×240 GIF로 변환하고 첫 프레임 PNG 생성. 루프 경계는 원본의 연속 동작이 아니며 시작 지점으로 돌아감.",
+    "animated": true,
+    "posterSrc": "./images/acanthamoeba-trophozoite-still.png",
+    "posterSha256": "020e6544fc82c316514c3962d2f358a1fcf947915da4fe23a5890baec869706a",
+    "animationFrames": 100,
+    "metadataEvidence": {
+      "License": "Original CIL:19326 page explicitly states Public Domain.",
+      "Specimen": "Live Acanthamoeba castellanii, axenic culture; phase contrast, 100x oil objective. Source recording time scale not specified.",
+      "OriginalBytes": 4610001
+    }
+  }
+]

@@ -6,6 +6,7 @@ import {assets,topicImages} from '../dist/data/illustrations.js';
 import {imageGalleryHTML} from '../dist/image-gallery.js';
 
 function dimensions(bytes){
+  if(/^GIF8[79]a$/.test(bytes.subarray(0,6).toString()))return [bytes.readUInt16LE(6),bytes.readUInt16LE(8)];
   if(bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))return [bytes.readUInt32BE(16),bytes.readUInt32BE(20)];
   if(bytes[0]===255&&bytes[1]===216){
     let offset=2;
@@ -22,12 +23,32 @@ function dimensions(bytes){
   }
   throw new Error('Unsupported or invalid image file');
 }
+function gifFrameCount(bytes){
+  let offset=13+((bytes[10]&128)?3*(2**((bytes[10]&7)+1)):0),frames=0;
+  const skipBlocks=()=>{while(offset<bytes.length){const length=bytes[offset++];if(!length)return;offset+=length;}throw Error('Truncated GIF blocks');};
+  while(offset<bytes.length){
+    const block=bytes[offset++];
+    if(block===0x3b)return frames;
+    if(block===0x21){offset++;skipBlocks();}
+    else if(block===0x2c){frames++;const packed=bytes[offset+8];offset+=9;if(packed&128)offset+=3*(2**((packed&7)+1));offset++;skipBlocks();}
+    else throw Error('Invalid GIF block');
+  }
+  throw Error('GIF trailer missing');
+}
 let placements=0;
 for(const asset of Object.values(assets)){
   const bytes=await readFile('dist/'+asset.src.replace(/^\.\//,''));
   assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,`${asset.id}: asset hash changed`);
   assert.deepEqual(dimensions(bytes),[asset.width,asset.height],`${asset.id}: image dimensions differ`);
   assert.ok(bytes.length<5*1048576,`${asset.id}: unnecessarily large image`);
+  if(asset.animated){
+    assert.equal(gifFrameCount(bytes),asset.animationFrames,`${asset.id}: GIF frames changed`);
+    assert.ok(asset.animationFrames>1,`${asset.id}: animation is static`);
+    assert.match(asset.posterSrc,/^\.\/images\/[a-z0-9-]+\.png$/);
+    const poster=await readFile('dist/'+asset.posterSrc.replace(/^\.\//,''));
+    assert.equal(createHash('sha256').update(poster).digest('hex'),asset.posterSha256,`${asset.id}: poster changed`);
+    assert.deepEqual(dimensions(poster),[asset.width,asset.height]);
+  }
   for(const key of ['author','originalTitle','license','licenseUrl','sourceUrl','checked','changes','alt','caption'])assert.ok(asset[key],`${asset.id}: missing attribution or explanation ${key}`);
 }
 for(const t of topics){

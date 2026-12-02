@@ -1070,6 +1070,94 @@ export const assets = {
     "changes": "원본 JPG 파일을 내용 변경 없이 저장. 한국어 설명은 별도 캡션으로 추가.",
     "sha256": "3b65901a462dd71cc755f40b713487d94a19ff12e3a9bf91fba27aafbcb2eecf",
     "bytes": 52389
+  },
+  "acanthamoeba-pseudodendritic": {
+    "id": "acanthamoeba-pseudodendritic",
+    "src": "./images/acanthamoeba-pseudodendritic.jpg",
+    "title": "가성수지상 병변을 보인 초기 증례",
+    "originalTitle": "Battaini et al., EID 2018, Figure A–D",
+    "alt": "네 패널 원본 중 A는 가성수지상 각막염으로 기술된 세극등 사진이며 B와 D는 아메바, C는 공생 세균의 현미경 사진",
+    "caption": "원문에서 A는 가성수지상 각막염으로 기술되었습니다. 이 증례는 가시아메바와 세균이 함께 확인된 감염입니다. 사진만으로 단독 감염이나 헤르페스 감염을 구분할 수 없습니다. B·D는 아메바, C는 공생 세균이며 C를 가시아메바로 해석하지 않습니다.",
+    "author": "Alexandre Battaini, Bernard La Scola, Gaëlle Ho Wang Yin, Louis Hoffart, Michel Drancourt / Emerging Infectious Diseases 2018",
+    "license": "Public domain",
+    "licenseUrl": "https://stacks.cdc.gov/view/cdc/51369",
+    "sourceUrl": "https://wwwnc.cdc.gov/eid/article/24/2/17-0541-f1",
+    "originalUrl": "https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg",
+    "downloadUrl": "https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg",
+    "width": 600,
+    "height": 449,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "네 패널을 포함한 원본 JPEG 유지. 화면에서 A 패널만 영역 확대하며 원본 확대에서는 전체를 표시. 한국어 캡션 추가.",
+    "sha256": "f9f83fd45c7750dee0cf11bb6051b0e32563b48edd56c836d5d8ae05a4d2fb78",
+    "bytes": 45955
+  },
+  "acanthamoeba-clinical-signs": {
+    "id": "acanthamoeba-clinical-signs",
+    "src": "./images/acanthamoeba-clinical-signs.png",
+    "title": "상피 변화·고리 침윤·신경 주위 침윤",
+    "originalTitle": "Fu et al., Life 2025;15:933, Figure 1",
+    "alt": "가시아메바 각막염에서 A 불규칙한 상피 결손, B 중간 주변부의 고리 침윤, C 각막 신경을 따라 방사상으로 나타난 침윤을 비교한 세극등 사진",
+    "caption": "A는 불규칙한 상피 결손, B는 고리 모양 기질 침윤, C는 신경을 따라 나타난 방사상 침윤의 예입니다. 모두 같은 환자의 시간 경과를 촬영한 사진이라는 뜻은 아닙니다.",
+    "author": "Lanxing Fu, Joanna Wasielica-Poslednik, Gerd Geerling, Scott Robbie, Fabiana D’Esposito, Mutali Musa, Daniele Tognetto, Rosa Giglio, Caterina Gagliano, Marco Zeppieri / Life 2025",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.mdpi.com/2075-1729/15/6/933",
+    "originalUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png",
+    "downloadUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png",
+    "width": 1926,
+    "height": 601,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "원본 PNG 유지. B·C 패널을 각각 CSS 영역 확대로 표시하며, 크게 보기에서는 전체 원본 표시. 한국어 캡션 추가.",
+    "sha256": "7b3398e619a1b7b5ea9b379e2edf3321d2e5d4d80772f84239806f24dcd571f2",
+    "bytes": 1087967
+  },
+  "acanthamoeba-confocal": {
+    "id": "acanthamoeba-confocal",
+    "src": "./images/acanthamoeba-confocal.png",
+    "title": "생체 공초점현미경에서 보이는 낭포",
+    "originalTitle": "Fu et al., Life 2025;15:933, Figure 2",
+    "alt": "각막 표층 상피와 앞쪽 기질의 공초점현미경 영상에서 밝고 둥글거나 고리 모양으로 보이는 가시아메바 낭포의 예",
+    "caption": "원문의 A는 표층 상피, B는 앞쪽 기질의 낭포 소견입니다. 밝은 원형·고리 모양 구조를 살피지만 밝은 점이 모두 낭포는 아니며, 검사 숙련도와 검체 검사·임상 소견을 함께 판단합니다.",
+    "author": "Lanxing Fu et al. / Life 2025;15:933, Figure 2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.mdpi.com/2075-1729/15/6/933",
+    "originalUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png",
+    "downloadUrl": "https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png",
+    "width": 2995,
+    "height": 1565,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "원본 PNG 내용 변경 없이 저장. 한국어 설명은 별도 캡션으로 추가.",
+    "sha256": "85eca70dfb5359ab8fa733cf5de090ca28e1d40519ca94a5872e0f26a4722600",
+    "bytes": 1084566
+  },
+  "acanthamoeba-trophozoite-motion": {
+    "id": "acanthamoeba-trophozoite-motion",
+    "src": "./images/acanthamoeba-trophozoite-motion.gif",
+    "title": "살아 있는 영양형의 형태 변화 · GIF",
+    "originalTitle": "CIL:19326, Acanthamoeba castellanii — Thelma Dunnebacke (2011)",
+    "alt": "배양한 살아 있는 가시아메바 영양형이 위족을 내밀고 거두며 모양을 바꾸는 실제 위상차 현미경 영상",
+    "caption": "배양한 가시아메바 영양형의 실제 위상차 현미경 영상입니다. 위족을 내밀고 모양을 바꾸는 부분을 20초 발췌했습니다. 환자 각막 내부 영상이 아니며, 원본 촬영의 실제 시간 배율이 알려져 있지 않아 감염 진행 속도를 나타내지 않습니다.",
+    "author": "Thelma Dunnebacke (2011) / Cell Image Library, CIL:19326",
+    "license": "Public domain",
+    "licenseUrl": "https://www.cellimagelibrary.org/images/19326",
+    "sourceUrl": "https://www.cellimagelibrary.org/images/19326",
+    "originalUrl": "https://www.cellimagelibrary.org/download/web_mp4/19326",
+    "downloadUrl": "https://www.cellimagelibrary.org/download/web_mp4/19326",
+    "width": 320,
+    "height": 240,
+    "kind": "clinical",
+    "checked": "2026-12-02",
+    "changes": "Public Domain MP4의 12–32초 구간을 시간 흐름 변경 없이 5fps·64색·320×240 GIF로 변환하고 첫 프레임 PNG 생성. 루프 경계는 원본의 연속 동작이 아니며 시작 지점으로 돌아감.",
+    "animated": true,
+    "posterSrc": "./images/acanthamoeba-trophozoite-still.png",
+    "posterSha256": "020e6544fc82c316514c3962d2f358a1fcf947915da4fe23a5890baec869706a",
+    "animationFrames": 100,
+    "sha256": "83c85a81d17fdc575234cab1e1f015c93943e540002731f7fc480683568ffc12",
+    "bytes": 2775979
   }
 };
 export const topicImages = {
@@ -1761,6 +1849,74 @@ export const topicImages = {
             },
             "regionLabel": "A",
             "alt": "각막염 뒤 혼탁과 신생혈관이 남은 각막의 실제 사진. 원본 A 패널을 화면에서 확대했습니다."
+          }
+        ]
+      }
+    ]
+  },
+  "acanthamoeba-keratitis": {
+    "heading": "각막 사진으로 비교하는 주요 소견",
+    "intro": "가성수지상 상피 병변, 고리 모양 기질 침윤, 신경 주위 침윤, 진행된 각막 손상을 비교합니다. 서로 다른 증례의 예시이며 사진의 순서가 정해진 진행 단계나 개인의 예후를 뜻하지 않습니다.",
+    "layout": "compare",
+    "items": [
+      {
+        "assetId": "acanthamoeba-pseudodendritic",
+        "label": "① 초기 가성수지상 병변",
+        "title": "가성수지상 각막염으로 보고된 증례",
+        "region": {
+          "x": 0,
+          "y": 0,
+          "width": 299,
+          "height": 220
+        },
+        "regionLabel": "A 패널",
+        "alt": "초기 가성수지상 각막염으로 보고된 환자의 각막 세극등 사진 A 패널",
+        "caption": "원문이 가성수지상 각막염으로 기술한 A 패널입니다. 헤르페스와 비슷한 표면 병변으로 오인될 수 있습니다. 가시아메바와 세균이 함께 확인된 증례이며, 원본 해상도가 낮아 가는 가지 모양의 세부 평가에는 한계가 있습니다."
+      },
+      {
+        "assetId": "acanthamoeba-clinical-signs",
+        "label": "② 기질 침윤의 한 형태",
+        "title": "고리 모양 기질 침윤",
+        "region": {
+          "x": 613,
+          "y": 13,
+          "width": 750,
+          "height": 523
+        },
+        "regionLabel": "B 패널",
+        "alt": "각막의 중간 주변부를 따라 회백색 혼탁이 고리처럼 이어지는 기질 침윤",
+        "caption": "각막 속 혼탁이 고리처럼 이어진 기질 침윤의 예입니다. 초기의 작은 다초점 침윤과는 다른 형태이며, 고리가 없다고 가시아메바를 배제하거나 고리만으로 확진하지 않습니다."
+      },
+      {
+        "assetId": "acanthamoeba-clinical-signs",
+        "label": "③ 신경을 따라 나타난 침윤",
+        "title": "방사상 각막 신경 주위 침윤",
+        "region": {
+          "x": 1363,
+          "y": 13,
+          "width": 554,
+          "height": 523
+        },
+        "regionLabel": "C 패널",
+        "alt": "각막 신경을 따라 선 모양으로 나타나는 회백색 방사상 침윤을 세극등으로 촬영한 사진",
+        "caption": "각막 신경을 따라 방사상·선 모양의 하얀 침윤이 보이는 예입니다. 가시아메바 감염을 의심하는 단서지만 단독 확진 소견은 아닙니다."
+      },
+      {
+        "assetId": "keratitis-acanthamoeba",
+        "label": "④ 기존 가이드의 진행된 사례"
+      }
+    ],
+    "sectionGroups": [
+      {
+        "sectionTitle": "영양형과 낭포는 어떻게 다른가요?",
+        "heading": "현미경 소견과 살아 있는 영양형",
+        "intro": "생체 공초점현미경의 낭포 사진과 배양한 영양형의 움직임은 서로 다른 검사·자료입니다. GIF 재생 버튼을 누르면 실제 배양 영상의 일부를 볼 수 있습니다.",
+        "items": [
+          {
+            "assetId": "acanthamoeba-confocal"
+          },
+          {
+            "assetId": "acanthamoeba-trophozoite-motion"
           }
         ]
       }

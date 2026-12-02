@@ -1,6 +1,6 @@
 # 환자교육 이미지 출처와 이용허락
 
-이미지별 이용 조건 확인일: 2026-10-29 · 51개 이미지, 51개 설명에 연결
+이미지별 이용 조건은 개별 확인일 참고 · 최근 추가 확인: 2026-12-02 · 55개 이미지, 52개 설명에 연결
 
 이미지마다 표시된 저작자·원본 링크·라이선스를 유지합니다. CC BY-SA 이미지의 이용 조건은 해당 이미지에 적용됩니다. 이미지를 수정·재배포할 때는 원본 페이지와 해당 라이선스의 조건을 확인하세요. 기관·저작자가 이 사이트나 진료를 추천·보증한다는 뜻은 아닙니다.
 
@@ -802,7 +802,7 @@ NIH/NEI 사이트의 모든 그림이 자유 이용 가능한 것은 아닙니�
 - 변경 여부: 원본 PNG 파일을 내용 변경 없이 저장. 한국어 설명은 별도 캡션으로 추가.
 - 확인일: 2026-10-29
 - SHA-256: `9732577d96c971e60a01c447d06e004c55d527e6c44bcb5e75e64da7fb4c4730`
-- 연결 설명: 1.8.1 콘택트렌즈 관련 각막염 — 원인균에 따른 경과
+- 연결 설명: 1.8.1 콘택트렌즈 관련 각막염 — 원인균에 따른 경과, 1.8.2 가시아메바 각막염
 
 ## 진행된 녹내장의 시신경유두
 
@@ -873,3 +873,59 @@ NIH/NEI 사이트의 모든 그림이 자유 이용 가능한 것은 아닙니�
 - 확인일: 2026-10-29
 - SHA-256: `3b65901a462dd71cc755f40b713487d94a19ff12e3a9bf91fba27aafbcb2eecf`
 - 연결 설명: 6.2 포도막염
+
+## 가성수지상 병변을 보인 초기 증례
+
+- 파일: `./images/acanthamoeba-pseudodendritic.jpg`
+- 원작 제목: Battaini et al., EID 2018, Figure A–D
+- 저작자·표시: Alexandre Battaini, Bernard La Scola, Gaëlle Ho Wang Yin, Louis Hoffart, Michel Drancourt / Emerging Infectious Diseases 2018
+- 이용허락: [Public domain](https://stacks.cdc.gov/view/cdc/51369)
+- 원본·이용 조건: [원본 설명 페이지](https://wwwnc.cdc.gov/eid/article/24/2/17-0541-f1)
+- 원본 파일: https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg
+- 저장에 사용한 주소: https://wwwnc.cdc.gov/eid/images/17-0541-F1.jpg
+- 변경 여부: 네 패널을 포함한 원본 JPEG 유지. 화면에서 A 패널만 영역 확대하며 원본 확대에서는 전체를 표시. 한국어 캡션 추가.
+- 확인일: 2026-12-02
+- SHA-256: `f9f83fd45c7750dee0cf11bb6051b0e32563b48edd56c836d5d8ae05a4d2fb78`
+- 연결 설명: 1.8.2 가시아메바 각막염
+
+## 상피 변화·고리 침윤·신경 주위 침윤
+
+- 파일: `./images/acanthamoeba-clinical-signs.png`
+- 원작 제목: Fu et al., Life 2025;15:933, Figure 1
+- 저작자·표시: Lanxing Fu, Joanna Wasielica-Poslednik, Gerd Geerling, Scott Robbie, Fabiana D’Esposito, Mutali Musa, Daniele Tognetto, Rosa Giglio, Caterina Gagliano, Marco Zeppieri / Life 2025
+- 이용허락: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://www.mdpi.com/2075-1729/15/6/933)
+- 원본 파일: https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png
+- 저장에 사용한 주소: https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g001.png
+- 변경 여부: 원본 PNG 유지. B·C 패널을 각각 CSS 영역 확대로 표시하며, 크게 보기에서는 전체 원본 표시. 한국어 캡션 추가.
+- 확인일: 2026-12-02
+- SHA-256: `7b3398e619a1b7b5ea9b379e2edf3321d2e5d4d80772f84239806f24dcd571f2`
+- 연결 설명: 1.8.2 가시아메바 각막염
+
+## 생체 공초점현미경에서 보이는 낭포
+
+- 파일: `./images/acanthamoeba-confocal.png`
+- 원작 제목: Fu et al., Life 2025;15:933, Figure 2
+- 저작자·표시: Lanxing Fu et al. / Life 2025;15:933, Figure 2
+- 이용허락: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://www.mdpi.com/2075-1729/15/6/933)
+- 원본 파일: https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png
+- 저장에 사용한 주소: https://mdpi-res.com/life/life-15-00933/article_deploy/html/images/life-15-00933-g002.png
+- 변경 여부: 원본 PNG 내용 변경 없이 저장. 한국어 설명은 별도 캡션으로 추가.
+- 확인일: 2026-12-02
+- SHA-256: `85eca70dfb5359ab8fa733cf5de090ca28e1d40519ca94a5872e0f26a4722600`
+- 연결 설명: 1.8.2 가시아메바 각막염
+
+## 살아 있는 영양형의 형태 변화 · GIF
+
+- 파일: `./images/acanthamoeba-trophozoite-motion.gif`
+- 원작 제목: CIL:19326, Acanthamoeba castellanii — Thelma Dunnebacke (2011)
+- 저작자·표시: Thelma Dunnebacke (2011) / Cell Image Library, CIL:19326
+- 이용허락: [Public domain](https://www.cellimagelibrary.org/images/19326)
+- 원본·이용 조건: [원본 설명 페이지](https://www.cellimagelibrary.org/images/19326)
+- 원본 파일: https://www.cellimagelibrary.org/download/web_mp4/19326
+- 저장에 사용한 주소: https://www.cellimagelibrary.org/download/web_mp4/19326
+- 변경 여부: Public Domain MP4의 12–32초 구간을 시간 흐름 변경 없이 5fps·64색·320×240 GIF로 변환하고 첫 프레임 PNG 생성. 루프 경계는 원본의 연속 동작이 아니며 시작 지점으로 돌아감.
+- 확인일: 2026-12-02
+- SHA-256: `83c85a81d17fdc575234cab1e1f015c93943e540002731f7fc480683568ffc12`
+- 연결 설명: 1.8.2 가시아메바 각막염

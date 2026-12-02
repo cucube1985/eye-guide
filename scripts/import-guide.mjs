@@ -16,7 +16,7 @@ const ids = {
   '1.2':'stye','1.2.1':'stye-incision','1.3':'subconjunctival-hemorrhage','1.4':'tearing',
   '1.5':'dry-eye','1.5.1':'artificial-tears','1.5.2':'mucin-secretagogues','1.5.3':'dry-eye-anti-inflammatory',
   '1.5.4':'serum-eye-drops','1.5.5':'ipl','1.5.6':'punctal-plugs','1.6':'blepharitis','1.6.1':'demodex',
-  '1.7':'pterygium','1.8':'keratitis','1.8.1':'contact-lens-keratitis',
+  '1.7':'pterygium','1.8':'keratitis','1.8.1':'contact-lens-keratitis','1.8.2':'acanthamoeba-keratitis',
   '2.1':'cataract','2.1.1':'cataract-timing','2.2':'presbyopia','2.2.1':'presbyopia-eye-drops',
   '3.1':'glaucoma-basics','3.1.1':'glaucoma-risk-factors','3.1.2':'glaucoma-lifestyle',
   '3.2':'glaucoma-progression','3.3':'glaucoma-treatment','3.4':'glaucoma-prognosis','3.5':'angle-closure',
@@ -72,7 +72,7 @@ export function parseGuide(input) {
       if(!topics.some(x=>x.number===link[1]))throw new Error(`${t.id}: 연결 대상 ${link[1]} 누락`);
     }
   }
-  return {categories,topics,metadata:{updated:'2026.11.09',sourceSha256:createHash('sha256').update(text).digest('hex')}};
+  return {categories,topics,metadata:{updated:'2026.12.02',sourceSha256:createHash('sha256').update(text).digest('hex')}};
 }
 
 if(process.argv[1]===fileURLToPath(import.meta.url)) {
