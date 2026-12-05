@@ -160,45 +160,16 @@ function anteriorSegment(mode='flow'){
 
 /* ---------- 7. 정상 시신경과 녹내장 시신경 ---------- */
 function cupDisc(){
-  // Illustrative thickness field, not measured OCT data or a normative deviation map.
-  // Shared color scale: cool = thinner, warm = thicker (ZEISS CIRRUS report guide).
-  const colors=['#163a91','#126ac0','#19a8c1','#3ebc86','#8bc74d','#e5d447','#f7a039','#e85d32','#c92d35'];
-  const heatColor=v=>{
-    const p=Math.max(0,Math.min(1,v))*(colors.length-1),i=Math.min(colors.length-2,Math.floor(p)),f=p-i;
-    const a=colors[i].slice(1).match(/../g).map(x=>parseInt(x,16)),b=colors[i+1].slice(1).match(/../g).map(x=>parseInt(x,16));
-    return `rgb(${a.map((x,j)=>Math.round(x+(b[j]-x)*f)).join(',')})`;
-  };
-  const rnflMap=(cx,damaged)=>{
-    let cells='';
-    for(let row=0;row<30;row++)for(let col=0;col<40;col++){
-      const x=(col-19.5)*8,y=(row-14.5)*8,r=Math.hypot(x,y);
-      const upper=Math.exp(-((x/65)**2+((y+57)/55)**2));
-      const lower=Math.exp(-(((x-8)/65)**2+((y-57)/55)**2));
-      const loss=damaged ? .82*Math.exp(-(((x+22)/65)**2+((y-58)/55)**2)) : 0;
-      const thickness=.12+.18*Math.exp(-(((r-65)/75)**2))+.62*upper+.62*lower-loss;
-      cells+=`<rect x="${cx-160+col*8}" y="${548+row*8}" width="8.2" height="8.2" fill="${heatColor(thickness)}"/>`;
-    }
-    return `${text(cx,518,damaged?'RNFL · 아래쪽 신경섬유층이 얇아진 예':'RNFL · 두께 분포가 보존된 예',17,700,'#294f43','middle')}
-      <g>${cells}<ellipse cx="${cx}" cy="668" rx="26" ry="30" fill="#dce2e5" stroke="#f7fafb" stroke-width="2"/></g>
-      ${text(cx,815,damaged?'아래쪽의 따뜻한 색 영역이 줄어듭니다.':'위·아래의 두꺼운 신경섬유 다발을 봅니다.',15,400,'#36594c','middle')}`;
-  };
   const disc=(cx,cupR,label,sub,ratio)=>`<defs><radialGradient id="fund-${cx}" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#d9633f"/><stop offset="1" stop-color="#9c2f22"/></radialGradient><clipPath id="clip-disc-${cx}"><circle cx="${cx}" cy="215" r="158"/></clipPath></defs>
   <circle cx="${cx}" cy="215" r="160" fill="url(#fund-${cx})"/>
   <ellipse cx="${cx}" cy="215" rx="66" ry="74" fill="#f2b679"/>
   <ellipse cx="${cx}" cy="215" rx="${cupR}" ry="${cupR*1.08}" fill="#fff1d2"/>
   <g clip-path="url(#clip-disc-${cx})" stroke="#a3342a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".9"><path d="M${cx-4} ${215-cupR*0.7}C${cx-8} ${150-cupR*0.2} ${cx-20} 110 ${cx-40} 92S${cx-100} 66 ${cx-136} 76"/><path d="M${cx+4} ${215-cupR*0.7}C${cx+10} ${150-cupR*0.2} ${cx+26} 112 ${cx+48} 96S${cx+104} 72 ${cx+138} 84"/><path d="M${cx-4} ${215+cupR*0.7}C${cx-8} ${280+cupR*0.2} ${cx-20} 320 ${cx-40} 338S${cx-100} 362 ${cx-136} 352"/><path d="M${cx+4} ${215+cupR*0.7}C${cx+10} ${280+cupR*0.2} ${cx+26} 318 ${cx+48} 334S${cx+104} 358 ${cx+138} 346"/><path d="M${cx-cupR*0.6} 215C${cx-60} 210 ${cx-90} 204 ${cx-120} 208" stroke-width="2.5"/></g>
   ${text(cx,410,label,19,700,'#294f43','middle')}${text(cx,436,sub,15,400,'#61776c','middle')}${text(cx,458,ratio,14,700,'#a47c1d','middle')}`;
-  const body=`<rect width="960" height="960" rx="14" fill="#faf9f2"/>${disc(250,22,'손상 없는 구조의 한 예','신경 테두리를 함께 살펴봅니다.','패임 크기에는 개인차가 있습니다.')}${disc(710,58,'신경 테두리가 줄어든 예','손상 부위와 시간에 따른 변화를 봅니다.','패임 비율 하나로 진단하지 않습니다.')}
+  const body=`<rect width="960" height="480" rx="14" fill="#faf9f2"/>${disc(250,22,'손상 없는 구조의 한 예','신경 테두리를 함께 살펴봅니다.','패임 크기에는 개인차가 있습니다.')}${disc(710,58,'신경 테두리가 줄어든 예','손상 부위와 시간에 따른 변화를 봅니다.','패임 비율 하나로 진단하지 않습니다.')}
   <path d="M310 200L424 150" stroke="#294f43" stroke-width="1.5"/>${text(428,148,'두꺼운',15,700,'#294f43')}${text(428,168,'신경 테두리',15,700,'#294f43')}
-  <path d="M774 196L880 150" stroke="#294f43" stroke-width="1.5"/>${text(884,148,'얇아진',15,700,'#294f43')}${text(884,168,'테두리',15,700,'#294f43')}
-  <path d="M90 483H870" stroke="#dce4dc"/>
-  ${rnflMap(250,false)}${rnflMap(710,true)}
-  <defs><linearGradient id="rnfl-thickness-scale">${colors.map((c,i)=>`<stop offset="${i/(colors.length-1)}" stop-color="${c}"/>`).join('')}</linearGradient></defs>
-  ${text(480,852,'RNFL = 망막신경섬유층 · 같은 색 범례로 두께 비교',16,700,'#294f43','middle')}
-  <rect x="320" y="869" width="320" height="16" rx="8" fill="url(#rnfl-thickness-scale)"/>
-  ${text(304,883,'얇음',15,700,'#36594c','end')}${text(656,883,'두꺼움',15,700)}
-  ${text(480,921,'설명을 위한 개념도 · 실제 환자의 OCT 검사 결과가 아닙니다.',15,400,'#61776c','middle')}`;
-  return svg('cup-disc','시신경 테두리와 RNFL 두께 지도 · 개념 비교','위쪽 안저 모식도 아래에 각각 대응하는 RNFL 두께 지도를 배치했습니다. 왼쪽은 위아래 신경섬유 다발의 두께가 보존된 예, 오른쪽은 아래쪽 다발이 얇아져 푸른색 영역이 늘어난 예입니다. 따뜻한 색은 두꺼움, 차가운 색은 얇음을 뜻합니다. 가운데 회색은 시신경유두로 두께 비교에서 제외합니다. 실제 검사 수치나 정상 범위와 비교한 이상 확률 지도는 아닙니다.',body,'0 0 960 960')+note('RNFL 두께 지도에서 붉고 노란색은 두꺼운 곳, 푸른색은 얇은 곳을 뜻합니다. 빨간색으로 이상 부위를 표시하는 ‘정상 범위 비교 지도’와는 색의 의미가 다릅니다. 패임 크기에는 개인차가 있으므로 시야검사·OCT와 시간에 따른 변화를 함께 봅니다.');
+  <path d="M774 196L880 150" stroke="#294f43" stroke-width="1.5"/>${text(884,148,'얇아진',15,700,'#294f43')}${text(884,168,'테두리',15,700,'#294f43')}`;
+  return svg('cup-disc','시신경 테두리의 구조 차이 · 개념 비교','눈 안쪽을 들여다본 안저 모식도. 가운데 패임과 그 주위 신경 테두리를 비교합니다. 패임의 원래 크기에는 개인차가 크며, 국소적인 테두리·신경섬유 손상과 시간에 따른 변화를 함께 평가합니다.',body,'0 0 960 480')+note('안저 검사와 OCT에서 이 패임과 신경섬유층 두께를 확인합니다. 패임이 원래 큰 사람도 있어, 한 번의 사진보다 시야검사·OCT와 시간에 따른 변화를 함께 봅니다.');
 }
 
 /* ---------- 8. 녹내장 진행 요인 ---------- */
@@ -283,7 +254,7 @@ export const extraVisuals={
   'ipl-treatment':()=>iplTreatment()+credit(source('https://eyewiki.aao.org/Intense_Pulsed_Light_%28IPL%29_therapy','AAO EyeWiki · IPL')),
   'aqueous-flow':()=>anteriorSegment('flow')+note('파란 점선은 눈 속 물(방수)의 흐름입니다. 이 물은 눈물과 다르며, 눈 안을 채우고 영양을 공급한 뒤 혈관으로 빠져나갑니다.')+credit(source(NEI_GLAUCOMA,'NEI · 녹내장')),
   'glaucoma-treatment-routes':()=>anteriorSegment('treatment')+note('치료는 안압을 낮추는 방향으로 작용합니다. 수술 종류에 따라 기존 배출 경로를 개선하거나 새 경로를 만듭니다. 어떤 치료를 먼저, 어떻게 조합할지는 녹내장 유형과 진행 정도에 따라 정합니다.')+credit(source('https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-medicines','NEI · 녹내장 약물')+' · '+source('https://www.nice.org.uk/guidance/ng81/chapter/Recommendations','NICE NG81')),
-  'cup-disc':()=>cupDisc()+credit(source(NEI_GLAUCOMA,'NEI · 녹내장')+' · '+source('https://asset-downloads.zeiss.com/catalogs/download/med2/d7907388-e635-4b50-891a-6ef6d5a5bccb/CIRRUS_How_to_Read_Reports_Guide_EN.pdf','ZEISS · OCT RNFL 두께 지도 해설')),
+  'cup-disc':()=>cupDisc()+credit(source(NEI_GLAUCOMA,'NEI · 녹내장')),
   'glaucoma-risk':()=>glaucomaRisk()+credit(source('https://www.nice.org.uk/guidance/ng81/chapter/Recommendations','NICE NG81')+' · '+source(NEI_GLAUCOMA,'NEI · 녹내장')),
   'glaucoma-lifestyle':()=>glaucomaLifestyle()+credit(source(NEI_GLAUCOMA,'NEI · 녹내장')),
   'glaucoma-monitoring':()=>glaucomaMonitoring()+credit(source('https://www.eugs.org/news/visual-field-progression-2021-02-21-pearl','EGS · 시야 진행 평가')+' · '+source('https://www.nice.org.uk/guidance/ng81/chapter/Recommendations','NICE NG81')),
