@@ -50,9 +50,9 @@ function renderNavigation(currentId) {
 }
 
 function renderHome() {
-  document.title='눈에 담다 · 안과 진료 안내';
+  document.title='For your eyes · 안과 진료 안내';
   $('#breadcrumb').innerHTML='눈 건강 라이브러리 <span>/</span> 전체 안내';
-  $('#main').innerHTML=`<section class="hero" aria-labelledby="home-heading"><div class="hero-copy"><div class="eyebrow">A LITTLE CLARITY FOR YOUR EYES</div><h1 id="home-heading">눈 건강,<br><strong>차근차근 함께.</strong></h1><p>어려웠던 눈 이야기, 이해하기 쉽게 담았습니다.<br>궁금한 질환을 선택하고 내 눈에 대해 알아보세요.</p><div class="hero-caption"><span>✓</span> 진료실에서 함께 보고, 집에서도 다시 읽는 안내</div></div><div class="eye-visual">${eyeDiagram('overview',true)}<div class="visual-caption">OUR EYES, A CLOSER LOOK · 눈의 구조 모식도</div></div></section><div class="welcome-strip"><span class="strip-icon" aria-hidden="true">✧</span><span><strong>어떤 설명이 필요하신가요?</strong> 질환을 선택하면 증상부터 치료, 관리 방법까지 볼 수 있어요.</span><span class="strip-end">${topics.length}개의 눈 건강 이야기</span></div><section class="library" aria-labelledby="library-heading"><div class="section-head"><h2 id="library-heading">질환별 안내<small>내 눈에 필요한 설명 찾기</small></h2><div class="search">${icon('search',14)}<label class="sr-only" for="search">질환 또는 증상 검색</label><input type="search" id="search" autocomplete="off" placeholder="질환 또는 증상으로 찾아보세요" value="${escape(query)}"><button class="search-clear" id="clear-search" aria-label="검색어 지우기" ${query?'':'hidden'}>×</button></div></div><div class="filters" role="group" aria-label="질환 분류">${categories.map(c=>`<button class="filter ${filter===c.id?'active':''}" data-filter="${c.id}" aria-pressed="${filter===c.id}">${c.label}<span>${c.id==='all'?topics.length:topics.filter(t=>t.category===c.id).length}</span></button>`).join('')}</div><div id="result-info" class="result-info" role="status" aria-live="polite"></div><div id="disease-grid" class="disease-grid"></div></section><section class="urgent-banner" aria-label="응급 증상 안내"><span class="urgent-icon" aria-hidden="true">!</span><div><h3>갑작스러운 눈의 변화, 기다리지 마세요.</h3><p>갑자기 시력이 떨어지거나 심한 통증, 번쩍임·날파리 증가, 커튼처럼 가리는 증상이 생기면 즉시 안과에 연락하거나 응급 진료를 받으세요.</p></div></section>`;
+  $('#main').innerHTML=`<section class="hero" aria-labelledby="home-heading"><div class="hero-copy"><div class="eyebrow">A LITTLE CLARITY FOR YOUR EYES</div><h1 id="home-heading" class="sr-only">For your eyes · 안과 진료 안내</h1><p>어려웠던 눈 이야기, 이해하기 쉽게 담았습니다.<br>궁금한 질환을 선택하고 내 눈에 대해 알아보세요.</p><div class="hero-caption"><span>✓</span> 진료실에서 함께 보고, 집에서도 다시 읽는 안내</div></div><div class="eye-visual">${eyeDiagram('overview',true)}<div class="visual-caption">OUR EYES, A CLOSER LOOK · 눈의 구조 모식도</div></div></section><div class="welcome-strip"><span class="strip-icon" aria-hidden="true">✧</span><span><strong>어떤 설명이 필요하신가요?</strong> 질환을 선택하면 증상부터 치료, 관리 방법까지 볼 수 있어요.</span><span class="strip-end">${topics.length}개의 눈 건강 이야기</span></div><section class="library" aria-labelledby="library-heading"><div class="section-head"><h2 id="library-heading">질환별 안내<small>내 눈에 필요한 설명 찾기</small></h2><div class="search">${icon('search',14)}<label class="sr-only" for="search">질환 또는 증상 검색</label><input type="search" id="search" autocomplete="off" placeholder="질환 또는 증상으로 찾아보세요" value="${escape(query)}"><button class="search-clear" id="clear-search" aria-label="검색어 지우기" ${query?'':'hidden'}>×</button></div></div><div class="filters" role="group" aria-label="질환 분류">${categories.map(c=>`<button class="filter ${filter===c.id?'active':''}" data-filter="${c.id}" aria-pressed="${filter===c.id}">${c.label}<span>${c.id==='all'?topics.length:topics.filter(t=>t.category===c.id).length}</span></button>`).join('')}</div><div id="result-info" class="result-info" role="status" aria-live="polite"></div><div id="disease-grid" class="disease-grid"></div></section><section class="urgent-banner" aria-label="응급 증상 안내"><span class="urgent-icon" aria-hidden="true">!</span><div><h3>갑작스러운 눈의 변화, 기다리지 마세요.</h3><p>갑자기 시력이 떨어지거나 심한 통증, 번쩍임·날파리 증가, 커튼처럼 가리는 증상이 생기면 즉시 안과에 연락하거나 응급 진료를 받으세요.</p></div></section>`;
   renderCards();
   $('#search').addEventListener('input',e=>{query=e.target.value;$('#clear-search').hidden=!query;renderCards();});
   $('#clear-search').addEventListener('click',()=>{query='';$('#search').value='';$('#clear-search').hidden=true;renderCards();$('#search').focus();});
@@ -77,7 +77,7 @@ function renderCards() {
 
 function renderArticle(t,routeState) {
   const category=categories.find(c=>c.id===t.category);
-  document.title=`${t.title} · 눈에 담다`;
+  document.title=`${t.title} · For your eyes`;
   $('#breadcrumb').innerHTML=`<a href="#/">눈 건강 라이브러리</a> <span>/</span> ${category.label}`;
   $('#main').innerHTML=articleHTML(t,{icon,groupIcon},routeState);
   stopVisuals=setupVitreousModels();
@@ -104,7 +104,7 @@ function route() {
     const topic=topics.find(t=>t.id===id);
     if(topic) renderArticle(topic,routeState);
     else {
-      document.title='설명을 찾을 수 없어요 · 눈에 담다';
+      document.title='설명을 찾을 수 없어요 · For your eyes';
       $('#breadcrumb').textContent='눈 건강 라이브러리';
       $('#main').innerHTML='<section class="not-found"><div class="eyebrow">EYE HEALTH GUIDE</div><h1>설명을 찾을 수 없어요.</h1><p>주소를 다시 확인하거나 전체 안내에서 질환을 선택해 주세요.</p><a class="primary-button" href="#/">전체 안내 보기</a></section>';
     }
