@@ -1,6 +1,6 @@
 # 환자교육 이미지 출처와 이용허락
 
-이미지별 이용 조건은 개별 확인일 참고 · 최근 추가 확인: 2026-12-02 · 55개 이미지, 52개 설명에 연결
+이미지별 이용 조건은 개별 확인일 참고 · 최근 추가 확인: 2026-12-07 · 61개 이미지, 52개 질환 설명 및 5개 해부학 참고 자료
 
 이미지마다 표시된 저작자·원본 링크·라이선스를 유지합니다. CC BY-SA 이미지의 이용 조건은 해당 이미지에 적용됩니다. 이미지를 수정·재배포할 때는 원본 페이지와 해당 라이선스의 조건을 확인하세요. 기관·저작자가 이 사이트나 진료를 추천·보증한다는 뜻은 아닙니다.
 
@@ -929,3 +929,87 @@ NIH/NEI 사이트의 모든 그림이 자유 이용 가능한 것은 아닙니�
 - 확인일: 2026-12-02
 - SHA-256: `83c85a81d17fdc575234cab1e1f015c93943e540002731f7fc480683568ffc12`
 - 연결 설명: 1.8.2 가시아메바 각막염
+
+## 안구의 단면
+
+- 파일: `./images/reference-eye-section.jpg`
+- 원작 제목: 1413 Structure of the Eye.jpg
+- 저작자·표시: OpenStax College
+- 이용허락: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:1413_Structure_of_the_Eye.jpg)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/1/15/1413_Structure_of_the_Eye.jpg
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/1/15/1413_Structure_of_the_Eye.jpg
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `d9500bc9cd9a35dc82ac08cd7df904aa9fb9f6d415e0cae0816607881b096c65`
+- 연결 설명: 참고 · 안구의 단면 구조
+
+## 눈꺼풀의 층과 분비샘
+
+- 파일: `./images/reference-eyelid-section.png`
+- 원작 제목: Gray893.png
+- 저작자·표시: Henry Vandyke Carter
+- 이용허락: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:Gray893.png)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/c/c3/Gray893.png
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/c/c3/Gray893.png
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `4e00e47a3971cb55cec2bcf89b759627870ec8f7c4b9ba1d24a06f7ff311acdc`
+- 연결 설명: 참고 · 눈꺼풀의 층과 지지 구조
+
+## 눈꺼풀판과 지지 인대
+
+- 파일: `./images/reference-eyelid-tarsus.png`
+- 원작 제목: Gray894.png
+- 저작자·표시: Henry Vandyke Carter
+- 이용허락: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:Gray894.png)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/6/6f/Gray894.png
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/6/6f/Gray894.png
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `55c8c719a83651e54528ef7054082f5ba8d2dda37c8f1320d5a8173ce76b826f`
+- 연결 설명: 참고 · 눈꺼풀의 층과 지지 구조
+
+## 안와와 외안근
+
+- 파일: `./images/reference-orbit-muscles.png`
+- 원작 제목: Gray889.png
+- 저작자·표시: Henry Vandyke Carter
+- 이용허락: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:Gray889.png)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/5/5f/Gray889.png
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/5/5f/Gray889.png
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `4986956df0b2bfb6499ed9b6d710f7e6d7d592feb892db10bd406ea7695079f0`
+- 연결 설명: 참고 · 안와와 외안근
+
+## 눈물길과 코 안으로의 연결
+
+- 파일: `./images/reference-lacrimal-atlas.png`
+- 원작 제목: Sobo 1909 765.png
+- 저작자·표시: Dr. Johannes Sobotta
+- 이용허락: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:Sobo_1909_765.png)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/5/57/Sobo_1909_765.png
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/5/57/Sobo_1909_765.png
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `79ca885c4ab4100e6cf02891b42025b8125b92845a01807f7959e0edb111cb52`
+- 연결 설명: 참고 · 눈물길과 주변 구조
+
+## 안면부의 표정근
+
+- 파일: `./images/reference-face-muscles.png`
+- 원작 제목: Gray378.png
+- 저작자·표시: Henry Vandyke Carter
+- 이용허락: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- 원본·이용 조건: [원본 설명 페이지](https://commons.wikimedia.org/wiki/File:Gray378.png)
+- 원본 파일: https://upload.wikimedia.org/wikipedia/commons/f/fa/Gray378.png
+- 저장에 사용한 주소: https://upload.wikimedia.org/wikipedia/commons/f/fa/Gray378.png
+- 변경 여부: 원본 도판 변경 없음. 한국어 용어 설명을 그림 아래에 별도로 제공합니다.
+- 확인일: 2026-12-07
+- SHA-256: `663a8a26e3e5108c3118ce45e87a5eeb2f82a0a933828371e5fddd97d55bccb9`
+- 연결 설명: 참고 · 안면부의 근육

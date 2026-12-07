@@ -5,6 +5,7 @@ import {setupPdtInfo} from './educational-visuals.js';
 import {setupVitreousModels} from './vitreous-model.js';
 import {parseGuideRoute,sectionElementId} from './guide-links.js';
 import {setupGuideSharing} from './guide-sharing.js';
+import {isReferenceRoute,referencePage,referenceArticleHTML} from './reference-guide.js';
 
 const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -100,6 +101,13 @@ function route() {
   if(routeState.section)routeState.view='detail';
   renderNavigation(id);
   if(!id) renderHome();
+  else if(isReferenceRoute(id)){
+    const title=referencePage(id)?.title||'눈과 안면부 해부학';
+    document.title=`${title} · 참고 · For your eyes`;
+    $('#breadcrumb').innerHTML='<a href="#/">눈 건강 라이브러리</a> <span>/</span> <a href="#/reference">참고</a>';
+    $('#main').innerHTML=referenceArticleHTML(id);
+    $('#print-reference')?.addEventListener('click',()=>window.print());
+  }
   else {
     const topic=topics.find(t=>t.id===id);
     if(topic) renderArticle(topic,routeState);

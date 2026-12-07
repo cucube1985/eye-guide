@@ -6,6 +6,14 @@
 
 GitHub 저장소: https://github.com/cucube1985/eye-guide
 
+## 해부학 참고 자료 (2026-12-07)
+
+메뉴의 **참고**에서 눈꺼풀, 안구, 안와·외안근, 눈물길, 안면부의 해부학 그림 6개를 5개 항목으로 볼 수 있습니다. [해부학 모아보기](https://cucube1985.github.io/eye-guide/#/reference)에서 그림 확대, 한국어 용어 설명, 관련 질환, 원본 출처와 이용허락을 제공합니다. Ciba/Netter는 별도 재사용 허락이 필요하므로 공식 자료 링크만 연결하고, 재사용 가능한 OpenStax 및 보호기간이 만료된 Gray·Sobotta 도판을 수록했습니다.
+
+- `content/references.json`: 참고 항목과 한국어 용어
+- `content/images/anatomy-reference.json`: 원본·이용허락 근거
+- `dist/reference-guide.js`: 참고 메뉴와 화면
+
 운영 방침(2026-11-09): GitHub Pages만 공개 운영합니다. 기존 ChatGPT Sites 주소는 소유자만 접근하는 비공개 보관 상태로 전환했습니다. 이후 콘텐츠 수정은 GitHub에 반영하며, 사용자의 별도 요청 없이 Sites를 재공개하거나 배포하지 않습니다.
 
 ## 포함된 설명
@@ -32,7 +40,7 @@ npm run dev
 ```
 
 - `build`: 원고의 제목·섹션을 읽어 `dist/data/topics.js`와 `dist/guide.md`를 생성합니다.
-- `check`: 51개 설명, 원고와 생성 데이터 일치, 기존 주소, 표·내부 링크, Markdown 안전 처리와 문법을 확인합니다.
+- `check`: 52개 설명, 원고와 생성 데이터 일치, 기존 주소, 표·내부 링크, Markdown 안전 처리와 문법, 해부학 참고 화면을 확인합니다.
 - `dev`: `http://127.0.0.1:4173`에서 사이트를 실행합니다.
 
 `index.html`을 파일로 직접 여는 대신 로컬 서버를 사용하세요. 항목을 새로 추가할 때는 `scripts/import-guide.mjs`에 문서 번호와 고유 주소를 추가하고, 검사 스크립트의 예상 항목 수를 갱신합니다.

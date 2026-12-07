@@ -44,3 +44,4 @@ for(const file of ['dist/styles.css','dist/favicon.svg','dist/.nojekyll','dist/v
 console.log(`PASS: ${topics.length}개 설명, 6개 분류, 기존 13개 주소, 원고 일치, 표 ${tables}개, 내부 링크 ${internalLinks}개, 안전한 Markdown 렌더링, JS 문법`);
 await import('./check-images.mjs');
 await import('./check-guide-features.mjs');
+await import('./check-references.mjs');

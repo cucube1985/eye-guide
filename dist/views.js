@@ -5,6 +5,7 @@ import {imageGalleryHTML} from './image-gallery.js';
 import {insertSectionVisuals} from './educational-visuals.js';
 import {topicImages} from './data/illustrations.js';
 import {routeHash,sectionKey,sectionElementId} from './guide-links.js';
+import {referenceNavigationHTML} from './reference-guide.js';
 
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shareButton=(key,label='이 부분 공유')=>`<button type="button" class="section-share" data-share-scope="${key}" aria-label="${escape(label)}">공유 · QR ↗</button>`;
@@ -17,7 +18,7 @@ const sectionHTML=(s,t,i,selected)=>{
 };
 export function navigationHTML(currentId,groupIcon){
   const current=topics.find(t=>t.id===currentId);
-  return categories.slice(1).map(c=>`<details class="nav-group" ${current?.category===c.id||(!currentId&&c.id==='anterior')?'open':''}><summary><span class="nav-symbol">${groupIcon(c.id)}</span>${c.label}<span class="nav-count">${topics.filter(t=>t.category===c.id).length}</span></summary><div class="nav-items">${topics.filter(t=>t.category===c.id).map(t=>`<a href="#/${t.id}" class="nav-item ${t.number.split('.').length>2?'is-child':''} ${currentId===t.id?'active':''}" ${currentId===t.id?'aria-current="page"':''} title="${escape(t.title)}"><span class="nav-number">${t.number}</span>${escape(t.shortTitle)}</a>`).join('')}</div></details>`).join('');
+  return categories.slice(1).map(c=>`<details class="nav-group" ${current?.category===c.id||(!currentId&&c.id==='anterior')?'open':''}><summary><span class="nav-symbol">${groupIcon(c.id)}</span>${c.label}<span class="nav-count">${topics.filter(t=>t.category===c.id).length}</span></summary><div class="nav-items">${topics.filter(t=>t.category===c.id).map(t=>`<a href="#/${t.id}" class="nav-item ${t.number.split('.').length>2?'is-child':''} ${currentId===t.id?'active':''}" ${currentId===t.id?'aria-current="page"':''} title="${escape(t.title)}"><span class="nav-number">${t.number}</span>${escape(t.shortTitle)}</a>`).join('')}</div></details>`).join('')+referenceNavigationHTML(currentId);
 }
 function briefHTML(t){
   const brief=briefs[t.id];
